@@ -28,7 +28,7 @@ Rotate the model, read real dimensions on it, edit them, take it apart, practise
 
 ## Download
 
-Get the latest Windows installer from **[Releases](https://github.com/MhDTam/Wersha-3D/releases/latest)**. The installer is unsigned, so Windows SmartScreen may ask you to confirm (More info → Run anyway).
+Get the latest portable Windows build from **[Releases](https://github.com/MhDTam/Wersha-3D/releases/latest)** — no installation needed, just run the `.exe`. The build is unsigned, so Windows SmartScreen may ask you to confirm (More info → Run anyway).
 
 ---
 
