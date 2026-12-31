@@ -2,8 +2,6 @@
 <p align="center"><b>Design it. Simulate it. Build it.</b><br>
 An interactive 3D workshop for carpentry and metalwork — the 3D model <i>is</i> the interface.</p>
 
-<p align="center"><a href="https://github.com/MhDTam/Wersha-3D/releases/latest"><b>⬇ Download for Windows</b></a></p>
-
 <p align="center"><img src="screenshots/workspace.webp" alt="Wersha 3D workspace" width="900"></p>
 
 Rotate the model, read real dimensions on it, edit them, take it apart, practise building it — then get the cut list and the build plan.
